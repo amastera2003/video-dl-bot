@@ -27,7 +27,7 @@ RUN --mount=type=bind,source=requirements-docker.txt,target=/tmp/requirements-do
         arm64) \
           FFMPEG_FILE_NAME='ffmpeg-master-latest-linuxarm64-gpl.tar.xz'; \
           DENO_FILE_NAME='deno-aarch64-unknown-linux-gnu.zip'; \
-          YT_DLP_FILE_NAME='yt-dlp' ;; \
+          YT_DLP_FILE_NAME='yt-dlp_linux_aarch64' ;; \
         *) \
           echo >&2 "error: unsupported architecture: ${CURRENT_ARCH}"; \
           exit 1 ;; \
