@@ -14,8 +14,8 @@ import (
 // Intended for Docker/k8s liveness probes.
 func runHealthServer(ctx context.Context, log *slog.Logger, ln net.Listener) error {
 	const (
-		readHeaderTimeout = 5 * time.Second
-		shutdownTimeout   = 5 * time.Second
+		readHeaderTimeout = 60 * time.Second
+		shutdownTimeout   = 60 * time.Second
 	)
 
 	mux := http.NewServeMux()
