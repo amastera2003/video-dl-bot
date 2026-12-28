@@ -286,7 +286,7 @@ func (y YtDlp) Version(ctx context.Context) (_ string, outErr error) {
 
 	var out bytes.Buffer
 
-	ctx, cancel := context.WithTimeout(ctx, 5*time.Second) //nolint:mnd
+	ctx, cancel := context.WithTimeout(ctx, 60*time.Second) //nolint:mnd
 	defer cancel()
 
 	if err := y.runner.Run(ctx, y.bin, []string{"--version"}, WithStdout(&out), WithEnv(y.env...)); err != nil {
